@@ -1,0 +1,5 @@
+/* Overrides específicos del Home (estilos globales en ../styles.css) */
+.hero-copy { text-align: center; }
+.hero-copy h2 { margin-bottom: 14px; }
+
+.mini-stat .stat-label { color: var(--muted); }

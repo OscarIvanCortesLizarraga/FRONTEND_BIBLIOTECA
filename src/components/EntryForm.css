@@ -1,0 +1,67 @@
+/* Modales de confirmación (éxito / error). Estilos base en ../styles.css */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 20, 70, 0.28);
+  -webkit-backdrop-filter: blur(7px) saturate(120%);
+  backdrop-filter: blur(7px) saturate(120%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  padding: 20px;
+  animation: modalFade 0.2s ease;
+}
+
+@keyframes modalFade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.modal-box {
+  background: #fff;
+  padding: 26px 26px 22px;
+  border-radius: 20px;
+  box-shadow: 0 24px 52px rgba(0, 26, 94, 0.22);
+  min-width: 300px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  border-top: 6px solid var(--blue, #003DA5);
+  animation: modalPop 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes modalPop {
+  from { transform: translateY(12px) scale(0.98); opacity: 0; }
+  to   { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.modal-success { border-top-color: #3C8B1A; }
+.modal-error   { border-top-color: #dc2626; }
+
+.modal-box p {
+  margin: 0 0 16px 0;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1.12rem;
+  color: #16233d;
+}
+
+.modal-success p { color: #2f6d14; }
+.modal-error p   { color: #b91c1c; }
+
+.modal-close {
+  border: none;
+  padding: 11px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #fff;
+  background: linear-gradient(120deg, #003DA5, #37A3BA);
+  transition: filter 0.2s ease, transform 0.12s ease;
+}
+.modal-success .modal-close { background: linear-gradient(120deg, #3C8B1A, #71A07A); }
+.modal-error .modal-close   { background: linear-gradient(120deg, #dc2626, #ef4444); }
+.modal-close:hover { filter: brightness(1.06); transform: translateY(-1px); }
