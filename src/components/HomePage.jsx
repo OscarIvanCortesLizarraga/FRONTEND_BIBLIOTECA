@@ -75,7 +75,7 @@ export default function HomePage({ isAdminAuthenticated = false }) {
 
         <div className="home-actions">
           <Link className="ghost-button" to={isAdminAuthenticated ? '/admin/lista' : '/login'}>
-            {isAdminAuthenticated ? 'Panel admin' : 'Iniciar sesión admin'}
+            {isAdminAuthenticated ? 'Panel admin' : 'Iniciar sesión'}
           </Link>
         </div>
       </header>
