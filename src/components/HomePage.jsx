@@ -84,8 +84,8 @@ export default function HomePage({ isAdminAuthenticated = false }) {
         <div className="hero-copy">
           <h2>BIENVENIDO A LA BIBLIOTECA </h2>
           <p>
-            Desde aquí puedes acceder al control de ingreso y salida de
-            biblioteca. Selecciona la opción que necesites para continuar.
+            Desde aquí puedes acceder al registro de ingreso y salida de
+            biblioteca. Selecciona la opción de ir a inicio para continuar.
           </p>
           <Link className="primary-button" to="/biblioteca">
             Ir a inicio
